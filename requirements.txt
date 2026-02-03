@@ -1,2 +1,5 @@
 fastapi
 fastapi[standard]
+pdfplumber
+sqlalchemy
+python-multipart
